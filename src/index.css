@@ -1,0 +1,18 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: var(--funky-font-family);
+  background: var(--funky-bg);
+  color: var(--funky-ink);
+  overflow: hidden;
+}
